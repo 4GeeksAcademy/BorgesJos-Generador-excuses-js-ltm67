@@ -9,17 +9,17 @@ window.onload = () => {
 
 let generateExcuse = () => {
 
-   let pronoun = ['The dog', 'My grandma', 'The mailman', 'My bird'];
-   let subject = ['ate', 'peed', 'crushed', 'broke'];
-   let action = ['my homework', 'my phone', 'the car'];
-   let possetion = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
+   let pron = ['The dog', 'My grandma', 'The mailman', 'My bird'];
+   let subjt = ['ate', 'peed', 'crushed', 'broke'];
+   let act = ['my homework', 'my phone', 'the car'];
+   let posset = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
 
-   let proIndx = Math.floor(Math.random() * pronoun.length);
-   let subIndx = Math.floor(Math.random() * subject.length);
-   let actIndx = Math.floor(Math.random() * action.length);
-   let possetionIndx = Math.floor(Math.random() * possetion.length);
+   let proIndx = Math.floor(Math.random() * pron.length);
+   let subIndx = Math.floor(Math.random() * subjt.length);
+   let actIndx = Math.floor(Math.random() * act.length);
+   let possetIndx = Math.floor(Math.random() * posset.length);
 
-   return pronoun[proIndx] + ' ' + subject[subIndx] + ' ' + action[actIndx] + ' ' + possetion[possetionIndx];
+   return pron[proIndx] + ' ' + subjt[subIndx] + ' ' + act[actIndx] + ' ' + posset[possetIndx];
 };
    
 
